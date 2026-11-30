@@ -1329,9 +1329,9 @@ window.SERVICES = [
   }
 ];
 window.CITY_NAMES = {
-  "korkino": "Коркино",
-  "chelyabinsk": "Челябинск",
-  "tyumen": "Тюмень",
-  "samara": "Самара",
-  "perm": "Пермь"
+  "korkino": "РљРѕСЂРєРёРЅРѕ",
+  "chelyabinsk": "Р§РµР»СЏР±РёРЅСЃРє",
+  "tyumen": "РўСЋРјРµРЅСЊ",
+  "samara": "РЎР°РјР°СЂР°",
+  "perm": "РџРµСЂРјСЊ"
 };
