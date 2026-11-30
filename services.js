@@ -5,73 +5,73 @@ window.CATEGORIES = [
   },
   {
     "id": "smas",
-    "label": "SMAS-лифтинг",
-    "details": "#approach"
+    "label": "SMAS-лифтинг", "details": "procedures/smas.html",
+    
   },
   {
     "id": "care",
     "label": "Уходовые процедуры",
-    "details": "#approach"
+    
   },
   {
     "id": "peeling",
     "label": "Пилинги",
-    "details": "#approach"
+    
   },
   {
     "id": "extra",
     "label": "Дополнительные",
-    "details": "#approach"
+    
   },
   {
     "id": "injection",
     "label": "Инъекционная косметология",
-    "details": "#approach"
+    
   },
   {
     "id": "lips",
     "label": "Аугментация губ",
-    "details": "#approach"
+    
   },
   {
     "id": "contour",
     "label": "Контурная пластика",
-    "details": "#approach"
+    
   },
   {
     "id": "botox",
     "label": "Ботулинотерапия",
-    "details": "#approach"
+    
   },
   {
     "id": "face-device",
     "label": "Аппаратные для лица",
-    "details": "#approach"
+    
   },
   {
     "id": "elos",
     "label": "ЭЛОС-эпиляция",
-    "details": "#approach"
+    
   },
   {
     "id": "body-device",
     "label": "Аппаратные для тела",
-    "details": "#approach"
+    
   },
   {
     "id": "hirudo",
     "label": "Гирудотерапия",
-    "details": "#approach"
+    
   },
   {
     "id": "body",
     "label": "Коррекция тела",
-    "details": "#approach"
+    
   },
   {
     "id": "edu",
     "label": "Обучение",
-    "details": "#approach"
+    
   }
 ];
 
