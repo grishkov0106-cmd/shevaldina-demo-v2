@@ -3,4 +3,4 @@ Allow: /dark-luxury/
 Disallow: /dark-luxury/js/
 Disallow: /soft-editorial/
 
-Sitemap: https://sheva1d1na.alwaysdata.net/www/sitemap.xml
+Sitemap: https://shevaldina-beauty.ru/sitemap.xml
