@@ -3,4 +3,4 @@ Allow: /dark-luxury/
 Disallow: /dark-luxury/js/
 Disallow: /soft-editorial/
 
-Sitemap: https://grishkov0106-cmd.github.io/shevaldina-demo-v2/sitemap.xml
+Sitemap: https://sheva1d1na.alwaysdata.net/www/sitemap.xml
